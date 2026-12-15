@@ -1,0 +1,58 @@
+{
+  "id": "est-north-021",
+  "nombre": "Estación del Norte - GROS",
+  "estado": "operativa",
+  "reserva_previa": false,
+  "ultima_actualizacion": "01/12/2026",
+  "ubicacion": {
+    "direccion": "Plaza mayor, 1",
+    "ciudad": "Donostia",
+    "zona": "Gros"
+  },
+  "tarifas": {
+    "moneda": "EUR",
+    "precio_desbloqueo": 2
+  },
+  "bicicletas": [
+    {
+      "bicicleta": {
+        "codigo": "bk-01",
+        "modelo": "XR-90",
+        "tipo": "deportiva"
+      },
+      "estado": "disponible",
+      "bateria_pct": 77,
+      "precio_minuto": 0.039
+    },
+    {
+      "bicicleta": {
+        "codigo": "bk-02",
+        "modelo": "UB-95",
+        "tipo": "urbana"
+      },
+      "estado": "en uso",
+      "bateria_pct": 21,
+      "precio_minuto": 0.029
+    },
+    {
+      "bicicleta": {
+        "codigo": "bk-03",
+        "modelo": "CG-XL",
+        "tipo": "cargo"
+      },
+      "estado": "mantenimiento",
+      "bateria_pct": 10,
+      "precio_minuto": 0.019
+    },
+    {
+      "bicicleta": {
+        "codigo": "bk-04",
+        "modelo": "UB-96",
+        "tipo": "urbana"
+      },
+      "estado": "disponible",
+      "bateria_pct": 100,
+      "precio_minuto": 0.029
+    }
+  ]
+}
