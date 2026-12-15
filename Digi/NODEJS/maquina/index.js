@@ -3,7 +3,7 @@ fetch("./maquina.json")
     .then((maquina) => {
         const salida = document.getElementById("salida");
 
-        salida.textContent = [
+        salida.innerHTML = [
             maquina.Nombre,
             maquina.Estado,
             maquina.Configuracion.ultima_actualizacion,
