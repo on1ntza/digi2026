@@ -1,29 +1,25 @@
-let maquina = require("./maquina.json");
-// Nombre de la máquina.
-console.log(maquina.Nombre);
-//Estado de la máquina.
-console.log(maquina.Estado);
-//Fecha de última actualización.
-console.log(maquina.Configuracion.ultima_actualizacion)
-//Precio del agua mineral.
-console.log(maquina.inventario[0].producto.precio)
-//Stock actual del refresco de cola.
-console.log(maquina.inventario[1].stock_actual);
-//Categoría de la barrita de chocolate.
-console.log(maquina.inventario[2].producto.categoria)
-//Moneda de valor 2 euros.
-console.log(maquina.Configuracion.pago.efectivo.monedas[4]);
-//Billete de 20 euros.
-console.log(maquina.Configuracion.pago.efectivo.billetes[2]);
-//cantidad de monedas
-console.log(maquina.Configuracion.pago.efectivo.monedas.length);
-//cantidad de billetes
-console.log(maquina.Configuracion.pago.efectivo.billetes.length);
-//cantidad de productos
-console.log(maquina.inventario.length);
-//codigo del agua mineral
-console.log(maquina.inventario[0].producto.codigo);
-//precio del refresco
-console.log(maquina.inventario[1].producto.precio);
-//stock maximo de la barrita
-console.log(maquina.inventario[2].stock_max);
+fetch("./maquina.json")
+    .then((respuesta) => respuesta.json())
+    .then((maquina) => {
+        const salida = document.getElementById("salida");
+
+        salida.textContent = [
+            maquina.Nombre,
+            maquina.Estado,
+            maquina.Configuracion.ultima_actualizacion,
+            maquina.inventario[0].producto.precio,
+            maquina.inventario[1].stock_actual,
+            maquina.inventario[2].producto.categoria,
+            maquina.Configuracion.pago.efectivo.monedas[4],
+            maquina.Configuracion.pago.efectivo.billetes[2],
+            maquina.Configuracion.pago.efectivo.monedas.length,
+            maquina.Configuracion.pago.efectivo.billetes.length,
+            maquina.inventario.length,
+            maquina.inventario[0].producto.codigo,
+            maquina.inventario[1].producto.precio,
+            maquina.inventario[2].stock_max
+        ].join("\n");
+    })
+    .catch((error) => {
+        document.getElementById("salida").textContent = "Error: " + error;
+    });
