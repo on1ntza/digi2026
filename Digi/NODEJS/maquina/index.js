@@ -18,7 +18,7 @@ fetch("./maquina.json")
             maquina.inventario[0].producto.codigo,
             maquina.inventario[1].producto.precio,
             maquina.inventario[2].stock_max
-        ].join("\n");
+        ].join("<br/>");
     })
     .catch((error) => {
         document.getElementById("salida").textContent = "Error: " + error;
