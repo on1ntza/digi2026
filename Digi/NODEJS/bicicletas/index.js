@@ -29,8 +29,8 @@ fetch("./bicicletas.json")
             estacion.bicicletas
                 .filter((bici) => bici.bicicleta.tipo === "cargo")
                 .map((bici) => bici.precio_minuto),
-            estacion.bicicletas.map((bici) => bici.bicicleta.codigo),
-            estacion.bicicletas.filter((bici) => bici.estado == "disponible"),
+                ...estacion.bicicletas.map((bici) => bici.bicicleta.codigo),
+                ...estacion.bicicletas.filter((bici) => bici.estado == "disponible"),
             Math.max(...estacion.bicicletas.map((bici) => bici.bateria_pct)),
             estacion.bicicletas.some((bici) => bici.bateria_pct < 20),
             estacion.bicicletas.map((bici) => bici.precio_minuto).reduce((suma, precio) => (suma + precio), 0) / estacion.bicicletas.length];
