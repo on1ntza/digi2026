@@ -1,6 +1,6 @@
 fetch("./bicicletas.json")
     .then((respuesta) => respuesta.json())
-    .then((maquina) => {
+    .then((estacion) => {
         const salida = document.getElementById("salida");
 
         let simples = [estacion.id,
