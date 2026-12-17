@@ -33,7 +33,7 @@ fetch("./bicicletas.json")
                 ...estacion.bicicletas.filter((bici) => bici.estado == "disponible"),
             Math.max(...estacion.bicicletas.map((bici) => bici.bateria_pct)),
             estacion.bicicletas.some((bici) => bici.bateria_pct < 20),
-            estacion.bicicletas.map((bici) => bici.precio_minuto).reduce((suma, precio) => (suma + precio), 0) / estacion.bicicletas.length];
+            estacion.bicicletas.map((bici) => bici.precio_minuto).reduce((suma, precio) => (suma + precio), 0) / estacion.bicicletas.length].join("<br/>");
 
         salida.innerHTML = simples + intermedios;
     }).catch((error) => {
